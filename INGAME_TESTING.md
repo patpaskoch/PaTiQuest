@@ -37,7 +37,8 @@ Scope: nur die ausgewählte Quest mit ihren Zielen (keine Questliste, keine Duo-
 - [ ] PT-QUEST-013 Lock/Unlock (••• und `/phq lock` / `unlock`): gesperrt nicht verschiebbar
 - [ ] PT-QUEST-014 Größe (Scale) wirkt
 - [ ] PT-QUEST-015 Einstellungen öffnen (`/phq settings` und •••) und speichern
-- [ ] PT-QUEST-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
+- ~~PT-QUEST-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`~~
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [ ] PT-QUEST-017 Test Mode `/phq test` zeigt eine Beispielquest
 - [ ] PT-QUEST-018 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
 - [ ] PT-QUEST-019 Keine Einrast-Einstellung mehr, Fenster frei verschiebbar
